@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MauiAppProjetoEventos.Views.MainPage">
+
+    <VerticalStackLayout Padding="20" Spacing="15" VerticalOptions="Center">
+
+        <Label 
+            Text="FESTIVA EVENTOS" 
+            HorizontalOptions="Center" 
+            Style="{StaticResource SubHeadline}"
+            SemanticProperties.HeadingLevel="Level1"
+            SemanticProperties.Description="Bem-vindo à FESTIVA EVENTOS!" />
+
+        <Button 
+            Text="Cadastre seu Evento"
+            Clicked="OnCadastrarEventoClicked"
+            HorizontalOptions="Center" />
+
+        <Label Text="Seja bem vindo(a)"
+               HorizontalOptions="Center"
+               VerticalOptions="Start"
+               FontSize="18"
+               TextColor="Blue" />
+
+
+    </VerticalStackLayout>
+
+</ContentPage>
+
+
+  
